@@ -10,7 +10,16 @@
 
 // console.log(sum(n))
 
+// Sum of all elements in an array
 
+let arr = [1,2,3,4,10];
+
+function sumArray(n){
+    if(n <= 0) return arr[0];
+    return arr[n] + sumArray(n-1);
+}
+
+console.log(sumArray(arr.length-1));
 
 
 
